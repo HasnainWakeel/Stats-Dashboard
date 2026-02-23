@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@latest/dist/full.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>DSL Dashboard</title>
+    <link rel="shortcut icon" href="./Media & Task/Fav-Icon.png" type="image/x-icon">
+    <style>
+        .card {
+            animation: fadeIn 0.4s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-base-200 min-h-screen p-8 flex flex-col items-center">
+
+    <h1 class="text-3xl font-bold text-center mb-6">Role-Based Interactive Dashboard</h1>
+
+    <div class="flex justify-center gap-4 mb-8">
+        <button class="btn btn-primary">Student</button>
+        <button class="btn btn-secondary">Instructor</button>
+        <button class="btn btn-accent">Admin</button>
+    </div>
+
+    <div class="stats-info grid grid-cols-1 md:grid-cols-3 gap-6 font-bold text-center text-3xl">Click on the buttons to
+        get the stats</div>
+    <button class="btn btn-outline mt-2 mt-8 hidden" id="refreshBtn">🔄 Refresh Stats</button>
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
